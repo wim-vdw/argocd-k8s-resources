@@ -3,7 +3,7 @@ kind: CronJob
 metadata:
   name: aarch64-assembly-test
 spec:
-  schedule: "*/15 * * * *" # runs every 15 minutes
+  schedule: "0 2 * * *" # runs once daily at 02:00
   jobTemplate:
     spec:
       template:

@@ -31,7 +31,7 @@ kind: CronJob
 metadata:
   name: cluster-info
 spec:
-  schedule: "*/15 * * * *" # runs every 15 minutes
+  schedule: "0 3 * * *" # runs once daily at 03:00
   jobTemplate:
     spec:
       template:

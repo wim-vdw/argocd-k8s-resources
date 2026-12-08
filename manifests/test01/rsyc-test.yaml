@@ -74,7 +74,7 @@ kind: CronJob
 metadata:
   name: rsync-cronjob
 spec:
-  schedule: "0 * * * *" # runs every hour
+  schedule: "0 1 * * *" # runs once daily at 01:00
   jobTemplate:
     spec:
       template:
