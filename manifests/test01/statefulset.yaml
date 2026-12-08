@@ -41,7 +41,7 @@ spec:
     spec:
       containers:
       - name: simple-container
-        image: wimvandenwyngaert/test:2.14.1
+        image: wimvandenwyngaert/test:3.0.2
         command:
         - /bin/sh
         - -c
