@@ -9,7 +9,7 @@ resources:
 helmCharts:
 - name: traefik
   repo: https://traefik.github.io/charts
-  version: 42.4.1
+  version: 43.1.0
   releaseName: traefik
   namespace: traefik
   includeCRDs: true
