@@ -9,6 +9,8 @@ ingressClass:
   isDefaultClass: false
 
 providers:
+  kubernetesCRD:
+    safeNaming: true
   kubernetesGateway:
     enabled: true
 
