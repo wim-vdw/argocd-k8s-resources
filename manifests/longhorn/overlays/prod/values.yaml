@@ -3,6 +3,8 @@ csi:
   provisionerReplicaCount: 1
   resizerReplicaCount: 1
   snapshotterReplicaCount: 1
+defaultSettings:
+  concurrentAutomaticEngineUpgradePerNodeLimit: 1
 longhornGlobalManager:
   replicas: 1
 longhornUI:
