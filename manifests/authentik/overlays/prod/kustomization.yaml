@@ -5,3 +5,4 @@ namespace: authentik
 
 resources:
 - namespace.yaml
+- authentik-sealed-secret.yaml
