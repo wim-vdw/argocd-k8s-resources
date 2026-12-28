@@ -73,7 +73,7 @@ spec:
           service:
             name: vite-vue-svc
             port:
-              number: 80
+              number: 8080
   tls:
   - hosts:
     - vite-vue-raspberrypi
