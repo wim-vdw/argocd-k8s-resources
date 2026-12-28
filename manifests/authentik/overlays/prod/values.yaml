@@ -19,4 +19,9 @@ postgresql:
 
 server:
   ingress:
-    enabled: false
+    enabled: true
+    ingressClassName: tailscale
+    hosts: [] # hostname comes from tls.hosts
+    tls:
+    - hosts:
+      - authentik  # becomes https://authentik.<tailnet>.ts.net
