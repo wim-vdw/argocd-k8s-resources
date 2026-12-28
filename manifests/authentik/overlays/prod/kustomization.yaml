@@ -6,3 +6,11 @@ namespace: authentik
 resources:
 - namespace.yaml
 - authentik-sealed-secret.yaml
+
+helmCharts:
+- name: authentik
+  repo: https://charts.goauthentik.io
+  version: 2026.11.1
+  releaseName: authentik
+  namespace: authentik
+  valuesFile: values.yaml
