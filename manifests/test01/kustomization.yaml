@@ -15,6 +15,7 @@ resources:
 - statefulset.yaml
 - rsyc-test.yaml
 - aarch64-assembly-test.yaml
+- vite-vue-app.yaml
 
 #labels:
 #- pairs:

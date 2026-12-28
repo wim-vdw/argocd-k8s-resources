@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vite-vue-dep
+  labels:
+    app: vite-vue-dep
+spec:
+  selector:
+    matchLabels:
+      run: vite-vue-app
+  replicas: 2
+  template:
+    metadata:
+      labels:
+        run: vite-vue-app
+    spec:
+      containers:
+      - name: vite-vue-server
+        image: wimvandenwyngaert/vite-vue-test:2.5.0
+        env:
+        - name: TZ
+          value: Europe/Brussels
+        ports:
+        - containerPort: 80
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vite-vue-svc
+  labels:
+    app: vite-vue-svc
+spec:
+  ports:
+  - port: 80
+    protocol: TCP
+  selector:
+    run: vite-vue-app
