@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: vite-vue-server
-        image: wimvandenwyngaert/vite-vue-test:2.5.1
+        image: wimvandenwyngaert/vite-vue-test:2.5.2
         env:
         - name: TZ
           value: Europe/Brussels
